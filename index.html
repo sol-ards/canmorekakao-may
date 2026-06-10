@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>캔모어 카카오채널 5월 운영 리포트</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#f0f2f5;color:#1a1a2e;font-size:14px;line-height:1.6}.report-header{background:#2c3e6b;color:#fff;padding:36px 0 30px}.report-header-inner{max-width:900px;margin:0 auto;padding:0 24px}.report-header h1{font-size:22px;font-weight:700;margin-bottom:6px}.period{font-size:13px;color:rgba(255,255,255,.6);margin-bottom:4px}.kpi-row{display:flex;gap:0;flex-wrap:wrap;margin-top:16px}.kpi-divider{width:1px;background:rgba(255,255,255,.15);align-self:stretch}.kpi-item{flex:1;min-width:100px;padding:0 18px;border-right:1px solid rgba(255,255,255,.15)}.kpi-item:first-child{padding-left:0}.kpi-item:last-child{border-right:none}.kpi-item .kv{font-size:24px;font-weight:800;color:#fff;line-height:1}.kpi-item .kl{font-size:11px;color:rgba(255,255,255,.6);margin-top:4px;line-height:1.4}.kpi-item .ks{font-size:11px;color:#a8c5f0;font-weight:600;margin-top:2px;line-height:1.4}.content{max-width:900px;margin:0 auto;padding:28px 24px 64px}.section{background:#fff;border-radius:12px;border:1px solid #e2e6ed;margin-bottom:16px;overflow:hidden}.section-header{padding:16px 24px;border-bottom:1px solid #f0f2f5;display:flex;align-items:center;gap:12px}.section-num{width:28px;height:28px;background:#e8edf8;color:#3a5ba0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0}.section-title{font-size:14px;font-weight:600;color:#1a1a2e}.section-body{padding:20px 24px}.insight{background:#eef3fc;border-left:3px solid #3a5ba0;border-radius:0 8px 8px 0;padding:11px 16px;font-size:13px;color:#2c3e6b;margin-top:16px;line-height:1.7}.insight::before{content:"💡 "}table{width:100%;border-collapse:collapse;font-size:13px}thead tr{background:#f7f8fa}th{padding:10px 12px;text-align:center;font-weight:600;color:#555;font-size:12px;border-bottom:1.5px solid #e2e6ed;white-space:nowrap}th.left,td.left{text-align:left}td{padding:10px 12px;text-align:center;border-bottom:1px solid #f0f2f5;color:#333;vertical-align:middle}tr:last-child td{border-bottom:none}tr:hover td{background:#fafbfd}.sum-row td{background:#eef3fc;font-weight:700;color:#2c3e6b;border-top:1.5px solid #e2e6ed}.err-row td{background:#fff8f8;color:#888}.r{display:inline-block;padding:2px 8px;border-radius:4px;font-size:12px;font-weight:600}.r-hi{background:#dcfce7;color:#14532d}.r-mid{background:#fef3c7;color:#78350f}.r-lo{background:#f1f5f9;color:#64748b}.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.stat{background:#f7f8fa;border:1px solid #e2e6ed;border-radius:10px;padding:14px 16px;text-align:center}.stat .sv{font-size:22px;font-weight:800;color:#2c3e6b}.stat .sl{font-size:11px;color:#888;margin-top:4px}.stat.dark{background:#2c3e6b;border-color:#2c3e6b}.stat.dark .sv,.stat.dark .sl{color:#fff}.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}.cbox{border:1px solid #e2e6ed;border-radius:10px;padding:14px 18px}.cbox.dim{opacity:.55}.cbox.main{border-color:#3a5ba0}.cbox .cl{font-size:11px;font-weight:600;color:#aaa;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}.cbox.main .cl{color:#3a5ba0}.cbox .cv{font-size:22px;font-weight:800;color:#1a1a2e}.cbox .cs{font-size:12px;color:#666;margin-top:4px}.bars{display:flex;flex-direction:column;gap:8px;margin:4px 0}.brow{display:flex;align-items:center;gap:10px}.blabel{width:175px;font-size:12px;color:#555;flex-shrink:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.btrack{flex:1;background:#f0f2f5;border-radius:4px;height:20px;overflow:hidden}.bfill{height:100%;border-radius:4px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;font-size:11px;font-weight:700}.bf-blue{background:#bfdbfe;color:#1e3a8a}.bf-green{background:#bbf7d0;color:#14532d}.bf-yellow{background:#fde68a;color:#78350f}.reco-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:20px 24px}.rc{border:1px solid #e2e6ed;border-radius:10px;padding:16px 16px 14px;position:relative}.rc-num{position:absolute;top:-10px;left:14px;background:#2c3e6b;color:#fff;font-size:10px;font-weight:700;padding:2px 10px;border-radius:4px}.rc-title{font-size:13px;font-weight:700;color:#1a1a2e;margin:6px 0 8px}.rc-body{font-size:12px;color:#666;line-height:1.7}.footer{text-align:center;padding:20px;font-size:12px;color:#aaa;font-weight:300}
+.trend-chart{background:#fafbfd;border:1px solid #e2e6ed;border-radius:10px;padding:18px 20px;margin-bottom:18px}
+.trend-title{font-size:12px;font-weight:700;color:#2c3e6b;margin-bottom:14px;display:flex;justify-content:space-between;align-items:baseline}
+.trend-subtitle{font-size:11px;color:#888;font-weight:400}
+.trend-grid{display:grid;grid-template-columns:80px 1fr 1fr;gap:0;align-items:center;font-size:12px}
+.trend-cell{padding:8px 6px;border-bottom:1px solid #f0f2f5}
+.trend-cell.head{font-size:11px;color:#888;font-weight:600;text-align:center;border-bottom:1.5px solid #e2e6ed}
+.trend-cell.metric{color:#555;font-weight:600}
+.trend-bar-wrap{display:flex;align-items:center;gap:8px;padding:6px 6px}
+.tb-track{flex:1;background:#f0f2f5;border-radius:3px;height:18px;overflow:hidden}
+.tb-fill{height:100%;border-radius:3px;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;font-size:11px;font-weight:700;color:#fff}
+.tb-apr{background:#a8b5d3}.tb-may-send{background:#ef4444}.tb-may-view{background:#22c55e}.tb-may-click{background:#3b82f6}
+.trend-legend{display:flex;gap:14px;justify-content:center;margin-top:12px;font-size:11px;color:#666}
+.trend-legend span{display:flex;align-items:center;gap:5px}
+.trend-legend .dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.err-notice{background:#fff8f8;border:1px solid #fecaca;border-left:3px solid #ef4444;border-radius:0 8px 8px 0;padding:10px 14px;font-size:12px;color:#7f1d1d;margin-bottom:14px;line-height:1.7}
+@media(max-width:640px){.kpi-item{flex:0 0 100%;border-right:none;border-bottom:1px solid rgba(255,255,255,.1);padding:10px 0}.kpi-item:last-child{border-bottom:none}.kpi-divider{display:none}.stat-row,.compare,.reco-grid{grid-template-columns:1fr}.report-header{padding:24px 0}.report-header-inner{padding:0 20px}.content{padding:16px 12px}}
+</style></head><body>
+
+<div class="report-header"><div class="report-header-inner">
+<h1>캔모어 카카오채널 운영 리포트_2026년 5월</h1>
+<div class="period">분석 기간: 2026.05.01 ~ 2026.05.31</div>
+<div class="period">운영 기준: 전체 친구 대상 / 올라운드닥터스 멤버 제외 / 매주 화·목 정기 발송</div>
+<div class="kpi-row">
+  <div class="kpi-item"><div class="kv">134명</div><div class="kl">5월 말 채널 친구수</div><div class="ks">↑ 순증 +18명 (신규 +24, 이탈 6)</div></div><div class="kpi-divider"></div>
+  <div class="kpi-item"><div class="kv">7회</div><div class="kl">정기 메시지 발송</div><div class="ks">8회 예정 중 5/19 에러 1회 미발송</div></div><div class="kpi-divider"></div>
+  <div class="kpi-item"><div class="kv">68.1%</div><div class="kl">평균 노출률</div><div class="ks">↓ 4월 74.4% 대비 −6.3%p</div></div><div class="kpi-divider"></div>
+  <div class="kpi-item"><div class="kv">26.9%</div><div class="kl">평균 클릭률 (노출대비)</div><div class="ks">↑ 4월 23.0% 대비 +3.9%p</div></div><div class="kpi-divider"></div>
+  <div class="kpi-item"><div class="kv">87명</div><div class="kl">소식 총 방문자</div><div class="ks">↓ 4월 94명 대비 −7.4%</div></div>
+</div></div></div>
+
+<div class="content">
+
+  <!-- 섹션 1: 친구수 -->
+  <div class="section"><div class="section-header"><div class="section-num">1</div><div class="section-title">채널 친구수 현황 및 증가 추이</div></div><div class="section-body">
+    <div class="compare">
+      <div class="cbox dim"><div class="cl">4월 (참고)</div><div class="cv">97 → 116명</div><div class="cs">순증 +19명 / 신규 추가 31명, 이탈 12명</div></div>
+      <div class="cbox main"><div class="cl">5월 (본 리포트)</div><div class="cv">116 → 134명</div><div class="cs">순증 +18명 / 신규 추가 24명, 이탈 6명</div></div>
+    </div>
+    <div style="font-size:12px;color:#888;margin-bottom:14px;"><strong style="color:#444;">5월 친구 추가 시점:</strong> 5/2(+2) · 5/4(+2) · 5/5(+2) · 5/6(+1) · 5/7(+2) · 5/8(+1) · 5/11(+3) · 5/12(+3) · 5/14(+3) · 5/17(+2) · 5/18(+1) · 5/19(+1) · 5/23(+1) &nbsp;|&nbsp; <strong style="color:#c0392b;">이탈:</strong> <span style="color:#c0392b;">(-6)</span></div>
+    <div class="bars"><div style="font-size:12px;font-weight:600;color:#888;margin-bottom:4px;">5월 주요 시점별 채널 친구수</div>
+      <div class="brow"><div class="blabel">05/01 (월초)</div><div class="btrack"><div class="bfill bf-blue" style="width:86.6%">116명</div></div></div>
+      <div class="brow"><div class="blabel">05/11 (+3명)</div><div class="btrack"><div class="bfill bf-blue" style="width:93.3%">125명</div></div></div>
+      <div class="brow"><div class="blabel">05/14 (+3명)</div><div class="btrack"><div class="bfill bf-blue" style="width:97.0%">130명</div></div></div>
+      <div class="brow"><div class="blabel">05/19 (134명 최초 도달)</div><div class="btrack"><div class="bfill bf-yellow" style="width:100.0%">134명</div></div></div>
+      <div class="brow"><div class="blabel">05/31 (월말)</div><div class="btrack"><div class="bfill bf-yellow" style="width:100.0%">134명</div></div></div>
+    </div>
+    <div class="insight">채널 친구 순증 <strong>+18명</strong>(4월 +19명과 유사). 신규 24명으로 줄었으나 이탈이 6명(4월 12명의 절반)으로 줄어 순증 규모 방어. <strong>5/19 이후 월말까지 134명 고정</strong> — 안정기 진입.</div>
+  </div></div>
+
+  <!-- 섹션 2: 메시지 발송 성과 -->
+  <div class="section"><div class="section-header"><div class="section-num">2</div><div class="section-title">메시지 발송 성과 (5월 전체)</div></div><div class="section-body">
+
+    <div class="err-notice">⚠️ <strong>5/19(화) 발송 에러 — 4월 운영 리포트 공유 시 보고 완료.</strong> 해당 콘텐츠는 다음 정기 발송일인 <strong>5/21(목)에 정상 발송</strong>. 실 발송 횟수 <strong>7회</strong>(예정 8회 대비 −1회).</div>
+
+    <div class="trend-chart">
+      <div class="trend-title">4월 vs 5월 — 월간 누계 발송·노출·클릭<span class="trend-subtitle">메시지별 합계 기준 · 단위: 회</span></div>
+      <div class="trend-grid">
+        <div class="trend-cell head metric">지표</div>
+        <div class="trend-cell head">4월 (9회)</div>
+        <div class="trend-cell head">5월 (7회)</div>
+        <div class="trend-cell metric">발송수</div>
+        <div class="trend-bar-wrap"><div class="tb-track"><div class="tb-fill tb-apr" style="width:100%">836</div></div></div>
+        <div class="trend-bar-wrap"><div class="tb-track"><div class="tb-fill tb-may-send" style="width:95.1%">795</div></div></div>
+        <div class="trend-cell metric">노출수</div>
+        <div class="trend-bar-wrap"><div class="tb-track"><div class="tb-fill tb-apr" style="width:74.4%">622</div></div></div>
+        <div class="trend-bar-wrap"><div class="tb-track"><div class="tb-fill tb-may-view" style="width:64.7%">541</div></div></div>
+        <div class="trend-cell metric">클릭수</div>
+        <div class="trend-bar-wrap"><div class="tb-track"><div class="tb-fill tb-apr" style="width:17.1%">143</div></div></div>
+        <div class="trend-bar-wrap"><div class="tb-track"><div class="tb-fill tb-may-click" style="width:17.7%">148</div></div></div>
+      </div>
+      <div class="trend-legend">
+        <span><span class="dot" style="background:#a8b5d3"></span>4월</span>
+        <span><span class="dot" style="background:#ef4444"></span>5월 발송</span>
+        <span><span class="dot" style="background:#22c55e"></span>5월 노출</span>
+        <span><span class="dot" style="background:#3b82f6"></span>5월 클릭</span>
+      </div>
+      <div style="font-size:11px;color:#888;margin-top:10px;line-height:1.5;">※ 메시지별 데이터 단순 합계 기준. 5월 발송 횟수가 7회(4월 9회 대비 −2회)로 총량 차이에 유의. 클릭 절대수(148회)는 발송이 적음에도 4월(143회) 대비 소폭 증가.</div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat dark"><div class="sv">68.1%</div><div class="sl">평균 노출률 (발송대비)</div></div>
+      <div class="stat dark"><div class="sv">26.9%</div><div class="sl">평균 클릭률 (노출대비)</div></div>
+      <div class="stat dark"><div class="sv">18.3%</div><div class="sl">평균 클릭률 (발송대비)</div></div>
+    </div>
+
+    <table><thead><tr>
+      <th class="left">발송일</th><th class="left">메시지 주제</th>
+      <th>발송수</th><th>노출수</th><th>클릭수</th>
+      <th>노출률</th><th>클릭률<br>(노출대비)</th><th>클릭률<br>(발송대비)</th>
+    </tr></thead><tbody>
+      <tr><td class="left">05/05 (화)</td><td class="left">"오늘, 항암제를 맞았어요." 투여 당일 주의 증상</td><td>105</td><td>70</td><td>9</td><td><span class="r r-lo">66.7%</span></td><td><span class="r r-lo">12.9%</span></td><td><span class="r r-lo">8.6%</span></td></tr>
+      <tr><td class="left">05/07 (목)</td><td class="left">"머리카락만의 이야기가 아니에요." 탈모 범주</td><td>105</td><td>67</td><td>15</td><td><span class="r r-lo">63.8%</span></td><td><span class="r r-lo">22.4%</span></td><td><span class="r r-lo">14.3%</span></td></tr>
+      <tr><td class="left">05/12 (화)</td><td class="left">항암 초반 근육통은 어떤 신호일까요?</td><td>111</td><td>79</td><td>14</td><td><span class="r r-hi">71.2%</span></td><td><span class="r r-lo">17.7%</span></td><td><span class="r r-lo">12.6%</span></td></tr>
+      <tr><td class="left">05/14 (목)</td><td class="left">'두피에 하얀 각질'… 당황하지 마세요!</td><td>111</td><td>82</td><td>25</td><td><span class="r r-hi">73.9%</span></td><td><span class="r r-mid">30.5%</span></td><td><span class="r r-lo">22.5%</span></td></tr>
+      <tr class="err-row"><td class="left" style="color:#c0392b;">05/19 (화)</td><td class="left" style="color:#c0392b;font-style:italic;">발송 에러 — 미전달 (4월 운영 리포트 공유 시 보고 완료)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td class="left">05/21 (목)</td><td class="left"><strong>"항암제 투여 후 내 몸은 어떻게 변할까요?"</strong><div style="font-size:11px;color:#888;font-weight:400;margin-top:2px;">5/19 예정 콘텐츠를 정기 발송일(목)에 발송</div></td><td>121</td><td>81</td><td>29</td><td><span class="r r-lo">66.9%</span></td><td><span class="r r-mid">35.8%</span></td><td><span class="r r-lo">24.0%</span></td></tr>
+      <tr><td class="left">05/26 (화)</td><td class="left">입맛이 사라지면… 식욕 저하·미각 변화</td><td>121</td><td>82</td><td>23</td><td><span class="r r-lo">67.8%</span></td><td><span class="r r-mid">28.0%</span></td><td><span class="r r-lo">19.0%</span></td></tr>
+      <tr><td class="left">05/28 (목)</td><td class="left"><strong>체중 변화는 몸이 보내는 중요한 신호 🏆</strong></td><td>121</td><td>80</td><td>33</td><td><span class="r r-lo">66.1%</span></td><td><span class="r r-hi">41.2%</span></td><td><span class="r r-mid">27.3%</span></td></tr>
+      <tr class="sum-row"><td class="left" colspan="2">평균 (실 발송 7회 기준)</td><td>113.6</td><td>77.3</td><td>21.1</td><td>68.1%</td><td>26.9%</td><td>18.3%</td></tr>
+    </tbody></table>
+    <div style="font-size:11px;color:#aaa;margin-top:8px;">🟢 클릭률 35%+ &nbsp;|&nbsp; 🟡 25~34% &nbsp;|&nbsp; ⬜ 25% 미만 (노출대비 기준)</div>
+
+    <div class="insight">노출률 <strong>68.1%</strong>로 4월(74.4%) 대비 −6.3%p 하락했으나, 클릭률(노출대비)은 <strong>26.9%</strong>로 3개월 최고 기록. 두 지표의 반대 방향 움직임은 <strong>열어본 수신자의 콘텐츠 관여도 상승</strong>을 나타내며, 노출률 하락은 5월 신규 합류자 집중 구간(+16명, 5/11~5/19)과 맞물린 일시적 현상으로 추정. <strong>05/28 체중 주제 41.2%는 역대 2위</strong>(1위: 4월 식사 47.7%).</div>
+  </div></div>
+
+  <!-- 섹션 3: 주제별 클릭률 -->
+  <div class="section"><div class="section-header"><div class="section-num">3</div><div class="section-title">메시지 클릭률(노출대비) 주제별 비교</div></div><div class="section-body">
+    <div class="bars">
+      <div class="brow"><div class="blabel">체중 변화 신호 (05/28) 🏆</div><div class="btrack"><div class="bfill bf-green" style="width:100.0%">41.2%</div></div></div>
+      <div class="brow"><div class="blabel">항암제 후 몸의 변화 (05/21)</div><div class="btrack"><div class="bfill bf-green" style="width:86.9%">35.8%</div></div></div>
+      <div class="brow"><div class="blabel">두피 하얀 각질 (05/14)</div><div class="btrack"><div class="bfill bf-yellow" style="width:74.0%">30.5%</div></div></div>
+      <div class="brow"><div class="blabel">식욕 저하·미각 변화 (05/26)</div><div class="btrack"><div class="bfill bf-yellow" style="width:67.9%">28.0%</div></div></div>
+      <div class="brow"><div class="blabel">탈모 범주 눈썹·속눈썹 (05/07)</div><div class="btrack"><div class="bfill bf-blue" style="width:54.4%">22.4%</div></div></div>
+      <div class="brow"><div class="blabel">항암 초반 근육통 (05/12)</div><div class="btrack"><div class="bfill bf-blue" style="width:43.0%">17.7%</div></div></div>
+      <div class="brow"><div class="blabel">투여 당일 주의 증상 (05/05)</div><div class="btrack"><div class="bfill bf-blue" style="width:31.3%">12.9%</div></div></div>
+    </div>
+    <div class="insight">최고 <strong>41.2%</strong>(체중 변화)와 최저 <strong>12.9%</strong>(투여 당일 주의) 간 28.3%p 차이. 환자 시선에서 신체 변화를 풀어낸 주제가 상위권, 의료적 주의사항형이 하위권. 식사·체중·식욕 계열은 <strong>3개월 연속 최상위권</strong>(3월 30.9% → 4월 47.7% → 5월 상위 2건 평균 34.6%). 탈모·두피는 '구체적 증상 묘사'형 제목 적용 이후 5월 2건 평균 26.5%로 4월(18.1%) 대비 +8.4%p 개선. 전체 평균: 3월 22.8% → 4월 23.0% → 5월 <strong>26.9%</strong> ▲3.9%p.</div>
+  </div></div>
+
+  <!-- 섹션 4: 소식 방문 -->
+  <div class="section"><div class="section-header"><div class="section-num">4</div><div class="section-title">소식 방문 통계</div></div><div class="section-body">
+    <div class="compare">
+      <div class="cbox dim"><div class="cl">4월 (참고)</div><div class="cv">94명</div><div class="cs">조회수 137회 · 일평균 3.1명 · 최다 04/02 23명</div></div>
+      <div class="cbox main"><div class="cl">5월 (본 리포트)</div><div class="cv">87명</div><div class="cs">조회수 151회 · 일평균 2.8명 · 최다 05/26 12명</div></div>
+    </div>
+    <div class="bars"><div style="font-size:12px;font-weight:600;color:#888;margin-bottom:4px;">5월 소식 일별 방문자 (메시지 발송일 기준)</div>
+      <div class="brow"><div class="blabel">05/26 메시지 발송일 🏆</div><div class="btrack"><div class="bfill bf-yellow" style="width:100.0%">12명</div></div></div>
+      <div class="brow"><div class="blabel">05/14 메시지 발송일</div><div class="btrack"><div class="bfill bf-blue" style="width:91.7%">11명</div></div></div>
+      <div class="brow"><div class="blabel">05/28 메시지 발송일</div><div class="btrack"><div class="bfill bf-blue" style="width:91.7%">11명</div></div></div>
+      <div class="brow"><div class="blabel">05/07 메시지 발송일</div><div class="btrack"><div class="bfill bf-blue" style="width:83.3%">10명</div></div></div>
+      <div class="brow"><div class="blabel">05/21 메시지 발송일</div><div class="btrack"><div class="bfill bf-blue" style="width:83.3%">10명</div></div></div>
+      <div class="brow"><div class="blabel">05/12 메시지 발송일</div><div class="btrack"><div class="bfill bf-blue" style="width:66.7%">8명</div></div></div>
+      <div class="brow"><div class="blabel">05/05 메시지 발송일</div><div class="btrack"><div class="bfill bf-blue" style="width:41.7%">5명</div></div></div>
+    </div>
+    <div class="insight">총 방문자 <strong>87명</strong>으로 4월(94명) 대비 소폭 감소. 조회수는 137→151회(+10.2%)로 증가 — <strong>1인당 조회수 1.46 → 1.74회</strong>로 열람 깊이 향상. 발송일 일평균 9.6명 vs 비발송일 0.8명 — <strong>약 11.5배</strong> 차이(4월 9.3배 대비 집중도 강화).</div>
+  </div></div>
+
+  <!-- 운영 제언 -->
+  <div class="section"><div class="section-header"><div class="section-num" style="background:#1a1a2e;color:#fff;font-size:11px;">🎯</div><div class="section-title">운영 제언</div></div><div class="reco-grid">
+    <div class="rc"><div class="rc-num">제언 1</div><div class="rc-title">콘텐츠 편성 원칙 강화</div><div class="rc-body">식사·체중·식욕 계열은 3개월 연속 최상위권 — <strong>월 1~2회 정기 편성 유지</strong>. 탈모·두피는 '구체적 증상 묘사'형 제목 효과 확인(+8.4%p) — <strong>전 주제 제목 작성에 환자 관찰 어휘 표준화</strong>. 정보성·주의사항형(2달 연속 최하위)은 편성 빈도를 줄이거나 환자 고민 → 의미 발견 구조로 재프레이밍.</div></div>
+    <div class="rc"><div class="rc-num">제언 2</div><div class="rc-title">채널 지표 모니터링</div><div class="rc-body">노출률 하락(68.1%)은 신규 합류자 안착 구간의 일시적 현상으로 추정 — <strong>6월 134명 고정 구간에서 회복 여부 확인</strong>. 임상이 후반부로 진입하면서 종료자 증가·신규 등록 정체 국면(W44 신규 0명)이 나타나고 있어, 향후 채널 친구 증가세 둔화 및 콘텐츠 관심 변화 가능성도 함께 모니터링.</div></div>
+    <div class="rc"><div class="rc-num">제언 3</div><div class="rc-title">운영 개선</div><div class="rc-body">5/19 에러 재발 방지를 위해 <strong>발송 당일 30분 내 수신 확인 절차</strong>를 루틴에 추가. 임상 종료 후에도 채널에 잔류하는 수신자를 위한 콘텐츠 방향(치료 후 관리·추적관찰 등) 검토 시작 시점으로 판단.</div></div>
+    <div class="rc"><div class="rc-num">제언 4</div><div class="rc-title">리포트 고도화</div><div class="rc-body">3~5월 누적 데이터로 주제 계열별 월간 클릭률 비교가 가능해짐. <strong>6월 리포트부터 3개월 추이 시각화</strong>를 추가하여 콘텐츠 편성 의사결정 근거 강화.</div></div>
+  </div></div>
+
+</div>
+<div class="footer">데이터 출처: 카카오채널_2026-05-01_2026-05-31.xls · 카카오톡 채널 관리자 화면</div>
+</body></html>
